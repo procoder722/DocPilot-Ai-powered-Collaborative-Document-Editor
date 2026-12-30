@@ -1,0 +1,13 @@
+{
+  "name": "docpilot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-powered collaborative document editor: React + TipTap frontend, Express + MongoDB backend",
+  "engines": { "node": ">=18.18" },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "node scripts/dev.mjs",
+    "test": "npm --prefix backend test && npm --prefix frontend test",
+    "build": "npm --prefix frontend run build"
+  }
+}
